@@ -23,21 +23,21 @@ Start with [Ask what the data can represent](chapters/01-representation.md). Use
 
 ## How to teach or study it
 
-Decide what the table can represent before computing anything. Read distributions before interpreting sample-to-sample variation, then use that variation to make and qualify an inference. Make a first attempt on paper. In the [unaided capstone](practice/capstone.md), submit a recommendation supported by the synthetic arrivals; distinguish operational and causal questions. Broader modeling and expert review remain open.
+Decide what the table can represent before computing anything. Read distributions before interpreting sample-to-sample variation, then use that variation to make and qualify an inference. Make a first attempt on paper. In the [unaided capstone](practice/capstone.md), submit a recommendation supported by the synthetic arrivals; distinguish operational and causal questions. The [repeated-looks exercise](practice/repeated-looks.md) compares the chance of a false rejection under two exact testing plans. Broader modeling and expert review remain open.
 
 ## What’s in this repo
 
 | Resource | Link | Coverage | Status |
 | --- | --- | --- | --- |
 | Manuscript | [README.md](chapters/README.md) | 5 written chapters | Compact rough draft |
-| Exercises and assessment | [capstone.md](practice/capstone.md) | Short chapter problems and 1 capstone | Draft |
+| Exercises and assessment | [Practice](practice/README.md) | Short chapter problems, 1 capstone and 1 exact testing-plan exercise | Draft |
 | Figures | [delay-histogram.svg](figures/delay-histogram.svg) | 1 SVG histogram | Included |
 | Datasets | [README.md](data/README.md) | 2 fictional CSVs | Included |
-| Code | [README.md](lab/README.md), [README.md](tests/README.md) | 3 lab scripts and 2 test modules | Offline Python |
+| Code | [README.md](lab/README.md), [README.md](tests/README.md) | 4 lab scripts and 3 test modules | Offline Python |
 | Blueprint or syllabus | — | — | Not found |
 | Slides | — | — | Not found |
 | Standalone quizzes | — | — | Not found |
-| Separate answer-key file | — | — | Not found |
+| Separate answer key | [Worked key](practice/repeated-looks-key.md) | Repeated-looks exercise | Open practice |
 | Videos | — | — | Not found |
 | Web or download edition | — | — | Not found |
 

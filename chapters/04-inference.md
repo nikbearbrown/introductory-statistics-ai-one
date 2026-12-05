@@ -32,6 +32,8 @@ Type I error means rejecting a true null. A level controls its probability under
 
 ## Exercises
 
+Use the [repeated-looks exercise](../practice/repeated-looks.md) for an exact worked example of how the stopping rule can affect the null rejection probability.
+
 - **Warm-up, quantile:** Explain why using 1.96 instead of 2.7764 here would make the displayed interval shorter but not make the study more precise.
 - **Warm-up, hypothesis:** State the nulls separately for benchmark estimation and the block-swap example.
 - **Application, interpretation:** Rewrite “there is a 95% chance the next trip is within 2.037 to 5.963.”
